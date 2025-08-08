@@ -2,7 +2,7 @@
 
 An **interactive business intelligence dashboard** that delivers deep insights into hotel performance, occupancy trends, and revenue drivers. Designed for hotel managers, revenue analysts, and decision-makers to monitor KPIs, identify patterns, and optimize operational strategies.
 
-![Dashboard Screenshot](./Hotel-Performance-Revenue-Analytics-Power-BI-Dashboard)
+![Dashboard Screenshot](./Hotel-Performance-Revenue-Analytics-Power-BI-Dashboard.PNG)
 
 ---
 
